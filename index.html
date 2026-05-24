@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrekWithAman — Himalayan Trek Experiences</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+   <link rel="stylesheet" href="trek.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">Trek<span>With</span>Aman</div>
+  <ul class="nav-links">
+    <li><a href="#treks">Treks</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#planner">Plan</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('planner').scrollIntoView({behavior:'smooth'})">Book a Trek</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg mountain-bg"></div>
+  <div class="hero-texture"></div>
+  <div class="hero-mountains">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,320 L0,220 L120,140 L200,180 L320,80 L440,160 L520,100 L600,140 L720,40 L800,100 L880,60 L960,120 L1040,50 L1120,110 L1200,70 L1320,150 L1440,100 L1440,320 Z" fill="rgba(13,31,13,0.6)"/>
+      <path d="M0,320 L0,260 L80,200 L160,230 L260,170 L360,210 L480,150 L560,190 L660,130 L760,170 L840,140 L940,180 L1060,120 L1160,165 L1280,130 L1380,175 L1440,150 L1440,320 Z" fill="rgba(13,31,13,0.85)"/>
+      <path d="M0,320 L0,290 L100,260 L220,280 L340,250 L460,270 L580,245 L700,265 L820,248 L940,268 L1060,252 L1180,270 L1300,255 L1440,265 L1440,320 Z" fill="#0d1f0d"/>
+    </svg>
+  </div>
+  <div class="hero-content fade-up visible">
+    <div class="hero-tag">🏔 Himalayan Trek Experiences</div>
+    <h1 class="hero-title">Where Every<br><em>Trail Tells</em><br>a Story</h1>
+    <p class="hero-sub">Guided treks across Uttarakhand's most spectacular mountain routes. Small groups, local expertise, zero compromise on safety.</p>
+    <div class="hero-btns">
+      <a href="#treks" class="btn-primary">Explore Treks</a>
+      <a href="#about" class="btn-ghost">Our Story</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><div class="stat-num">120+</div><div class="stat-label">Treks Completed</div></div>
+  <div class="stat"><div class="stat-num">800+</div><div class="stat-label">Happy Trekkers</div></div>
+  <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Unique Routes</div></div>
+  <div class="stat"><div class="stat-num">5★</div><div class="stat-label">Avg. Rating</div></div>
+</div>
+
+<!-- TREKS -->
+<section class="treks-section" id="treks">
+  <div class="treks-header fade-up">
+    <div>
+      <div class="section-tag">Featured Treks</div>
+      <h2 class="section-title">Handpicked<br>Himalayan Routes</h2>
+    </div>
+    <a href="#planner" class="btn-ghost" style="color:var(--pine)">View All Treks</a>
+  </div>
+  <div class="treks-grid">
+    <div class="trek-card fade-up">
+      <img src="image/k1.png" class="trek-card-img" alt="Kedarkantha">
+      <div class="trek-overlay">
+        <span class="trek-difficulty diff-hard">Easy to Moderate • 5 Days</span>
+        <h3 class="trek-name">Kedarkantha Peak</h3>
+        <div class="trek-meta">
+          <span>📍 Uttarkashi</span>
+          <span>⬆ 3,800m</span>
+          <span>👥 Max 12</span>
+        </div>
+        <div class="trek-price">₹8,999 / person</div>
+        <button class="trek-btn">Explore Route</button>
+      </div>
+    </div>
+    <div class="trek-card fade-up">
+      <img src="image/t1.jpeg" class="trek-card-img" alt="Chopta Tungnath">
+      <div class="trek-overlay">
+        <span class="trek-difficulty diff-moderate">Moderate • 3 Days</span>
+        <h3 class="trek-name">Chopta Tungnath</h3>
+        <div class="trek-meta"><span>📍 Rudraprayag</span><span>⬆ 3,680m</span></div>
+        <div class="trek-price">₹5,499 / person</div>
+        <button class="trek-btn">Explore Route</button>
+      </div>
+    </div>
+    <div class="trek-card fade-up">
+      <img src="image/nt1.jpg" class="trek-card-img" alt="Nag Tibba">
+      <div class="trek-overlay">
+        <span class="trek-difficulty diff-easy">Easy • 2 Days</span>
+        <h3 class="trek-name">Nag Tibba</h3>
+        <div class="trek-meta"><span>📍 Mussoorie</span><span>⬆ 3,022m</span></div>
+        <div class="trek-price">₹2,999 / person</div>
+        <button class="trek-btn">Explore Route</button>
+      </div>
+    </div>
+    <div class="trek-card fade-up">
+      <img src="image/rk1.jpg" class="trek-card-img" alt="Roopkund">
+      <div class="trek-overlay">
+        <span class="trek-difficulty diff-hard"> Moderate to Difficult • 6 Days</span>
+        <h3 class="trek-name">Roopkund Lake</h3>
+        <div class="trek-meta"><span>📍 Chamoli</span><span>⬆ 5,029m</span></div>
+        <div class="trek-price">₹12,999 / person</div>
+        <button class="trek-btn">Explore Route</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-img-wrap fade-up">
+    <img src="image/me1.JPG"class="about-img-main" alt="Aman on trail">
+    
+      <div class="about-badge-num">5+</div>
+      <div class="about-badge-text">Years on trails</div>
+    </div>
+  </div>
+  <div class="about-content fade-up">
+    <div class="section-tag">Who We Are</div>
+    <h2 class="section-title">Born in the<br>Himalayas,<br>Built for You</h2>
+    <p class="about-body">I'm Aman, a Dehradun-based trek guide and mountain enthusiast who has spent years exploring Uttarakhand's hidden trails. TrekWithAman was born from a simple belief — that the mountains are for everyone, and every trek should feel safe, personal, and unforgettable.</p>
+    <p class="about-body" style="margin-top:0">Every route we offer has been walked, tested, and refined. No inflated group sizes. No generic itineraries. Just real mountain experiences led by someone who genuinely loves this terrain.</p>
+    <div class="about-features">
+      <div class="feature-item">
+        <div class="feature-icon">🎯</div>
+        <div class="feature-text"><strong>Certified Guide</strong><span>IMF & NIMAS certified trek leadership</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">👥</div>
+        <div class="feature-text"><strong>Small Groups</strong><span>Max 12 trekkers per batch</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🏥</div>
+        <div class="feature-text"><strong>Safety First</strong><span>First aid trained, emergency protocols</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-text"><strong>Leave No Trace</strong><span>Responsible & eco-conscious trekking</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANNER -->
+<section class="planner-section" id="planner">
+  <div class="planner-inner">
+    <div class="section-tag">Trek Planner</div>
+    <h2 class="section-title" style="color:var(--snow)">Plan Your<br>Perfect Trek</h2>
+    <p class="planner-sub">Tell us what you're looking for and we'll match you with the right route, dates, and group.</p>
+    <div class="planner-form fade-up">
+      <div class="form-group">
+        <label>Destination</label>
+        <select>
+          <option>Kedarkantha</option>
+          <option>Chopta Tungnath</option>
+          <option>Nag Tibba</option>
+          <option>Roopkund</option>
+          <option>Valley of Flowers</option>
+          <option>Har Ki Dun</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Difficulty</label>
+        <select>
+          <option>Easy (Beginner)</option>
+          <option>Moderate</option>
+          <option>Hard (Experienced)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Month</label>
+        <select>
+          <option>January</option>
+          <option>February</option>
+          <option>March</option>
+          <option>April</option>
+          <option>May</option>
+          <option>June</option>
+          <option>October</option>
+          <option>November</option>
+          <option>December</option>
+        </select>
+      </div>
+      <button class="plan-btn">Get My Plan →</button>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="exp-section" id="experiences">
+  <div class="exp-header fade-up">
+    <div class="section-tag">Why Trek With Us</div>
+    <h2 class="section-title">Everything Taken<br>Care Of</h2>
+  </div>
+  <div class="exp-grid">
+    <div class="exp-card fade-up">
+      <div class="exp-num">01</div>
+      <div class="exp-icon">🗺</div>
+      <h3 class="exp-title">Custom Itineraries</h3>
+      <p class="exp-text">Every trek plan is tailored to your fitness level, available days, and interests. No cookie-cutter packages.</p>
+    </div>
+    <div class="exp-card fade-up">
+      <div class="exp-num">02</div>
+      <div class="exp-icon">⛺</div>
+      <h3 class="exp-title">Camp & Gear</h3>
+      <p class="exp-text">Quality tents, sleeping bags, and camping equipment included. You just need to show up with your boots.</p>
+    </div>
+    <div class="exp-card fade-up">
+      <div class="exp-num">03</div>
+      <div class="exp-icon">🍲</div>
+      <h3 class="exp-title">Trail Meals</h3>
+      <p class="exp-text">Hot, nutritious meals prepared fresh on trail. Vegetarian and non-vegetarian options available throughout.</p>
+    </div>
+    <div class="exp-card fade-up">
+      <div class="exp-num">04</div>
+      <div class="exp-icon">📡</div>
+      <h3 class="exp-title">Safety & Support</h3>
+      <p class="exp-text">Satellite communication, first aid kits, and emergency evacuation plans on every single trek.</p>
+    </div>
+    <div class="exp-card fade-up">
+      <div class="exp-num">05</div>
+      <div class="exp-icon">📸</div>
+      <h3 class="exp-title">Photography Tips</h3>
+      <p class="exp-text">Get guidance on capturing the best shots at the best moments. Memories you'll actually want to frame.</p>
+    </div>
+    <div class="exp-card fade-up">
+      <div class="exp-num">06</div>
+      <div class="exp-icon">🚐</div>
+      <h3 class="exp-title">Pickup & Drop</h3>
+      <p class="exp-text">Transfers from Dehradun/Haridwar/Rishikesh to the trek base camp and back. All logistics handled.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="test-header fade-up">
+    <div class="section-tag">Trekker Stories</div>
+    <h2 class="section-title">What People Say</h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card fade-up">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Kedarkantha with Aman was the best decision of my life. His knowledge of the terrain and the way he manages the group is extraordinary. Already planning my next trek."</p>
+      <div class="test-author">
+        <div class="test-avatar">RK</div>
+        <div><div class="test-name">Rahul Kapoor</div><div class="test-trek">Kedarkantha, Dec 2024</div></div>
+      </div>
+    </div>
+    <div class="test-card fade-up">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"As a first-timer, I was nervous. But Aman's patience and encouragement made me summit Tungnath at sunrise. I cried. 10/10, zero regrets."</p>
+      <div class="test-author">
+        <div class="test-avatar">PS</div>
+        <div><div class="test-name">Priya Sharma</div><div class="test-trek">Chopta Tungnath, Oct 2024</div></div>
+      </div>
+    </div>
+    <div class="test-card fade-up">
+      <div class="test-stars">★★★★</div>
+      <p class="test-text">"Roopkund was brutal but Aman's team made it feel achievable. The meals were surprisingly good for 5000m altitude. Highly recommend for serious trekkers."</p>
+      <div class="test-author">
+        <div class="test-avatar">AM</div>
+        <div><div class="test-name">Arjun Mehta</div><div class="test-trek">Roopkund, Sep 2024</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="gallery-header fade-up">
+    <div class="section-tag">On The Trail</div>
+    <h2 class="section-title">From the Mountains</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="image/k2.jpg" class="gallery-img" alt="Kedarkantha Summit">
+      <div class="gallery-label">Kedarkantha Summit</div>
+    </div>
+    <div class="gallery-item">
+     <img src="image/cf.jpeg" class="gallery-img" alt="Campfire Nights">
+      <div class="gallery-label">Campfire Nights</div>
+    </div>
+    <div class="gallery-item">
+      <img src="image/cm1.jpg" class="gallery-img" alt="Chopta Meadows">
+      <div class="gallery-label">Chopta Meadows</div>
+    </div>
+    <div class="gallery-item">
+      <img src="image/mw1.jpg" class="gallery-img" alt="Milky Way at 4000m">
+      <div class="gallery-label">Milky Way at 4000m</div>
+    </div>
+    <div class="gallery-item">
+      <img src="image/sr2.webp" class="gallery-img" alt="Sunrise from the Ridge">
+      <div class="gallery-label">Sunrise from the Ridge</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="section-tag">Ready to Trek?</div>
+  <h2 class="section-title" style="color:var(--snow);margin-bottom:1rem">Your Next Adventure<br>Starts Here</h2>
+  <p class="cta-sub">Spots fill up fast — especially for winter and spring batches. Reach out and let's plan your trek.</p>
+  <div class="cta-btns">
+    <a href="tel:+918923934655" class="btn-primary">📞 Call Aman</a>
+    <a href="mailto:amangusain95@gmail.com" class="btn-primary" style="background:transparent;border:2px solid rgba(212,168,66,0.5);color:var(--gold)">✉ Email Us</a>
+  </div>
+  <p style="margin-top:2rem;color:rgba(200,223,200,0.35);font-size:0.8rem">Based in Dehradun, Uttarakhand · WhatsApp: +91 89239 34655</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo">Trek<span>With</span>Aman</span>
+      <p class="footer-desc">Himalayan trek experiences led by a local guide who genuinely loves the mountains. Small groups, big experiences, zero shortcuts.</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/aman-gusain-298310258/" class="social-btn">in</a>
+<a href="https://www.instagram.com/_aman_gusain/" class="social-btn">ig</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Treks</h4>
+      <ul class="footer-links">
+        <li><a href="#">Kedarkantha</a></li>
+        <li><a href="#">Chopta Tungnath</a></li>
+        <li><a href="#">Nag Tibba</a></li>
+        <li><a href="#">Roopkund</a></li>
+        <li><a href="#">Har Ki Dun</a></li>
+        <li><a href="#">Valley of Flowers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <ul class="footer-links">
+        <li><a href="#">About Aman</a></li>
+        <li><a href="#">Safety Policy</a></li>
+        <li><a href="#">What's Included</a></li>
+        <li><a href="#">Packing List</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li><a href="tel:+918923934655">+91 89239 34655</a></li>
+        <li><a href="mailto:amangusain95@gmail.com">amangusain95@gmail.com</a></li>
+        <li><a href="#">Dehradun, Uttarakhand</a></li>
+        <li><a href="#">WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 <span>TrekWithAman</span> · All rights reserved</p>
+    <p class="footer-copy">Made with ❤ in Dehradun</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
