@@ -6,7 +6,7 @@ A responsive and interactive trekking website built using **HTML, CSS, and JavaS
 
 ## 🌐 Live Demo
 
-🔗 https://trek-with-aman.netlify.app
+🔗https://trekwithaman.netlify.app/
 
 
 
