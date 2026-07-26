@@ -117,18 +117,7 @@ Or use **VS Code Live Server** for the best experience.
 
 ---
 
-# 📸 Screenshots
 
-Add screenshots of:
-
-- Home Page
-- Trek Listing
-- Trek Filter
-- Trek Details Modal
-- Booking Form
-- Mobile View
-
----
 
 # 🤝 Contributing
 
