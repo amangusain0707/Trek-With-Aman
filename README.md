@@ -8,7 +8,7 @@ A responsive and interactive trekking website built using **HTML, CSS, and JavaS
 
 🔗 https://trek-with-aman.netlify.app
 
-> *(Replace this link if your deployed URL is different.)*
+
 
 ---
 
