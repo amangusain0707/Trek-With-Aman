@@ -1,73 +1,179 @@
-# TrekWithAman 🏔
+# 🏔 Trek With Aman
 
-A full-featured trek planning and booking website for Himalayan 
-routes across Uttarakhand, built with vanilla HTML, CSS, and JavaScript.
+A responsive and interactive trekking website built using **HTML, CSS, and JavaScript**. The platform allows users to explore Himalayan treks, view detailed trek information, filter treks based on difficulty, and submit real booking requests through an integrated booking form.
 
-## 🌐 Live Site
-[trekwithaman.netlify.app](https://trekwithaman.netlify.app)
+---
 
-## 📸 Preview
-<!-- Add a screenshot of your site here after uploading one -->
+## 🌐 Live Demo
 
-## Features
-- Interactive trek cards with difficulty ratings and pricing
-- Trek planner form — filter by destination, difficulty, and month
-- Image gallery with hover effects
-- Smooth scroll navigation with animated navbar
-- Custom cursor with lag effect
-- Fade-up scroll animations throughout
-- Testimonials section
-- Fully responsive for mobile and desktop
-- Contact section with direct call and email links
+🔗 https://trek-with-aman.netlify.app
 
-## Tech Stack
-- **HTML5** — semantic structure
-- **CSS3** — custom properties, grid, flexbox, animations
-- **JavaScript** — scroll effects, cursor, intersection observer
-- **Fonts** — Playfair Display, Barlow (Google Fonts)
-- **Hosting** — Netlify
+> *(Replace this link if your deployed URL is different.)*
 
-## Project Structure
+---
 
+## ✨ Features
+
+### 🏕 Explore Popular Treks
+- Browse a curated collection of Himalayan trekking destinations.
+- Beautiful trek cards with images and essential information.
+- Responsive layout for desktop, tablet, and mobile devices.
+
+### 📅 Online Booking Form
+- Functional booking form powered by **Formspree**.
+- Users can submit:
+  - Name
+  - Email
+  - Trek Name
+  - Preferred Date
+- Booking requests are delivered directly via email without requiring a backend.
+
+### 💬 WhatsApp Booking
+- Floating WhatsApp button for instant communication.
+- One-click booking inquiry with a pre-filled message.
+
+### 🔍 Trek Filter
+- Filter treks by difficulty level.
+- Interactive JavaScript functionality for a smoother user experience.
+
+### 📖 Trek Details Modal
+- Click **Explore Route** to open a detailed popup.
+- Displays:
+  - Trek Overview
+  - Duration
+  - Difficulty
+  - Altitude
+  - Highlights
+  - Pricing
+
+### 🎨 Modern User Interface
+- Responsive design
+- Smooth scrolling
+- Custom animations
+- Interactive hover effects
+- Clean and modern layout
+
+---
+
+# 🛠 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Formspree
+- Netlify
+
+---
+
+# 📂 Project Structure
+
+```
 Trek-With-Aman/
-├── index.html        # Main HTML file
+│
+├── index.html
+├── trek.css
+├── script.js
+├── image/
+├── README.md
+└── assets/
+```
 
-├── trek.css          # All styles
+---
 
-├── script.js         # Cursor, scroll animations, planner
+# 🚀 Getting Started
 
-└── image/            # Trek and gallery photos
+Clone the repository
 
-├── k1.png        # Kedarkantha
+```bash
+git clone https://github.com/amangusain0707/Trek-With-Aman.git
+```
 
-├── k2.jpg        # Kedarkantha gallery
+Navigate into the project
 
-├── t1.jpeg       # Chopta Tungnath
+```bash
+cd Trek-With-Aman
+```
 
-├── nt1.jpg       # Nag Tibba
+Open the project
 
-├── rk1.jpg       # Roopkund
+```bash
+index.html
+```
 
-├── cf.jpeg       # Campfire
+Or use **VS Code Live Server** for the best experience.
 
-├── cm1.jpg       # Chopta Meadows
+---
 
-├── mw1.jpg       # Milky Way
+# 📌 Future Enhancements
 
-├── sr2.webp      # Sunrise
+- User Authentication
+- Online Payment Integration
+- Weather API
+- Google Maps Route Integration
+- Trek Reviews & Ratings
+- Admin Dashboard
+- Booking History
+- Email Confirmation System
 
-└── me1.JPG       # About photo
+---
 
-## Treks Covered
-| Trek | Difficulty | Duration | Altitude | Price |
-|------|-----------|----------|----------|-------|
-| Kedarkantha | Hard | 5 Days | 3,800m | ₹8,999 |
-| Chopta Tungnath | Moderate | 3 Days | 3,680m | ₹5,499 |
-| Nag Tibba | Easy | 2 Days | 3,022m | ₹2,999 |
-| Roopkund | Hard | 6 Days | 5,029m | ₹12,999 |
+# 📸 Screenshots
 
-## Contact
+Add screenshots of:
+
+- Home Page
+- Trek Listing
+- Trek Filter
+- Trek Details Modal
+- Booking Form
+- Mobile View
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Author
+
 **Aman Gusain**
-- ✉ amangusain95@gmail.com
-- 📍 Dehradun, Uttarakhand
-- 🔗 [LinkedIn](https://www.linkedin.com/in/aman-gusain-298310258)
+
+Frontend Developer
+
+- GitHub: https://github.com/amangusain0707
+- LinkedIn: https://www.linkedin.com/in/aman-gusain-298310258
+
+---
+
+# ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
