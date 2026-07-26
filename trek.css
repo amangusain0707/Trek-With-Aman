@@ -209,3 +209,184 @@ footer{background:var(--forest);padding:4rem 4rem 2rem;border-top:1px solid rgba
   .footer-grid{grid-template-columns:1fr 1fr}
   .nav-links{display:none}
 }
+
+.planner-form input,
+.planner-form select {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  color: white;
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+.planner-form input::placeholder {
+  color: rgba(255,255,255,0.4);
+}
+
+.planner-form input:focus,
+.planner-form select:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25D366;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  z-index: 9999;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+/* Filter Buttons */
+.filter-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 8px 20px;
+  border: 1px solid rgba(61,107,61,0.3);
+  background: transparent;
+  color: var(--forest);
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #000;
+}
+
+/* Modal */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 99999;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal-box {
+  background: #1a2e1a;
+  border: 1px solid rgba(212,168,66,0.3);
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 520px;
+  width: 100%;
+  position: relative;
+}
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: rgba(200,223,200,0.6);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.modal-close:hover { color: var(--gold); }
+.modal-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+.modal-meta {
+  color: rgba(200,223,200,0.55);
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+.modal-desc {
+  color: rgba(200,223,200,0.85);
+  line-height: 1.8;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+  font-weight: 300;
+}
+.modal-book {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.9rem;
+  transition: opacity 0.3s;
+}
+.modal-book:hover { opacity: 0.88; }
+
+/* WhatsApp Float */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25D366;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  z-index: 9999;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+
+/* Planner form full width */
+.planner-form form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+.planner-form .plan-btn {
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+}
+.planner-form input,
+.planner-form select {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  color: white;
+  font-size: 0.95rem;
+  margin-top: 6px;
+  font-family: 'Barlow', sans-serif;
+}
+.planner-form input::placeholder { color: rgba(255,255,255,0.35); }
+.planner-form input:focus,
+.planner-form select:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+.planner-form select option { background: var(--forest); }

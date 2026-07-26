@@ -5,14 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TrekWithAman — Himalayan Trek Experiences</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
-
-
-   <link rel="stylesheet" href="trek.css">
+<link rel="stylesheet" href="trek.css">
 </head>
 <body>
 
 <div class="cursor" id="cursor"></div>
 <div class="cursor-ring" id="cursorRing"></div>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/918923934655?text=Hi Aman! I want to book a trek." 
+   class="whatsapp-float" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2 class="modal-title" id="modalTitle"></h2>
+    <div class="modal-meta" id="modalMeta"></div>
+    <p class="modal-desc" id="modalDesc"></p>
+    <a class="modal-book" id="modalBook" href="https://wa.me/918923934655" target="_blank">
+      Book This Trek on WhatsApp →
+    </a>
+  </div>
+</div>
 
 <!-- NAV -->
 <nav id="mainNav">
@@ -68,10 +87,15 @@
       <div class="section-tag">Featured Treks</div>
       <h2 class="section-title">Handpicked<br>Himalayan Routes</h2>
     </div>
-    <a href="#planner" class="btn-ghost" style="color:var(--pine)">View All Treks</a>
+    <div class="filter-btns">
+      <button class="filter-btn active" onclick="filterTreks('all', this)">All</button>
+      <button class="filter-btn" onclick="filterTreks('easy', this)">Easy</button>
+      <button class="filter-btn" onclick="filterTreks('moderate', this)">Moderate</button>
+      <button class="filter-btn" onclick="filterTreks('hard', this)">Hard</button>
+    </div>
   </div>
   <div class="treks-grid">
-    <div class="trek-card fade-up">
+    <div class="trek-card fade-up" data-difficulty="hard">
       <img src="image/k1.png" class="trek-card-img" alt="Kedarkantha">
       <div class="trek-overlay">
         <span class="trek-difficulty diff-hard">Easy to Moderate • 5 Days</span>
@@ -82,37 +106,37 @@
           <span>👥 Max 12</span>
         </div>
         <div class="trek-price">₹8,999 / person</div>
-        <button class="trek-btn">Explore Route</button>
+        <button class="trek-btn" onclick="openModal('Kedarkantha Peak')">Explore Route</button>
       </div>
     </div>
-    <div class="trek-card fade-up">
+    <div class="trek-card fade-up" data-difficulty="moderate">
       <img src="image/t1.jpeg" class="trek-card-img" alt="Chopta Tungnath">
       <div class="trek-overlay">
         <span class="trek-difficulty diff-moderate">Moderate • 3 Days</span>
         <h3 class="trek-name">Chopta Tungnath</h3>
         <div class="trek-meta"><span>📍 Rudraprayag</span><span>⬆ 3,680m</span></div>
         <div class="trek-price">₹5,499 / person</div>
-        <button class="trek-btn">Explore Route</button>
+        <button class="trek-btn" onclick="openModal('Chopta Tungnath')">Explore Route</button>
       </div>
     </div>
-    <div class="trek-card fade-up">
+    <div class="trek-card fade-up" data-difficulty="easy">
       <img src="image/nt1.jpg" class="trek-card-img" alt="Nag Tibba">
       <div class="trek-overlay">
         <span class="trek-difficulty diff-easy">Easy • 2 Days</span>
         <h3 class="trek-name">Nag Tibba</h3>
         <div class="trek-meta"><span>📍 Mussoorie</span><span>⬆ 3,022m</span></div>
         <div class="trek-price">₹2,999 / person</div>
-        <button class="trek-btn">Explore Route</button>
+        <button class="trek-btn" onclick="openModal('Nag Tibba')">Explore Route</button>
       </div>
     </div>
-    <div class="trek-card fade-up">
+    <div class="trek-card fade-up" data-difficulty="hard">
       <img src="image/rk1.jpg" class="trek-card-img" alt="Roopkund">
       <div class="trek-overlay">
-        <span class="trek-difficulty diff-hard"> Moderate to Difficult • 6 Days</span>
+        <span class="trek-difficulty diff-hard">Moderate to Difficult • 6 Days</span>
         <h3 class="trek-name">Roopkund Lake</h3>
         <div class="trek-meta"><span>📍 Chamoli</span><span>⬆ 5,029m</span></div>
         <div class="trek-price">₹12,999 / person</div>
-        <button class="trek-btn">Explore Route</button>
+        <button class="trek-btn" onclick="openModal('Roopkund Lake')">Explore Route</button>
       </div>
     </div>
   </div>
@@ -121,11 +145,9 @@
 <!-- ABOUT -->
 <section class="about-section" id="about">
   <div class="about-img-wrap fade-up">
-    <img src="image/me1.JPG"class="about-img-main" alt="Aman on trail">
-    
-      <div class="about-badge-num">5+</div>
-      <div class="about-badge-text">Years on trails</div>
-    </div>
+    <img src="image/me1.JPG" class="about-img-main" alt="Aman on trail">
+    <div class="about-badge-num">5+</div>
+    <div class="about-badge-text">Years on trails</div>
   </div>
   <div class="about-content fade-up">
     <div class="section-tag">Who We Are</div>
@@ -160,40 +182,63 @@
     <h2 class="section-title" style="color:var(--snow)">Plan Your<br>Perfect Trek</h2>
     <p class="planner-sub">Tell us what you're looking for and we'll match you with the right route, dates, and group.</p>
     <div class="planner-form fade-up">
-      <div class="form-group">
-        <label>Destination</label>
-        <select>
-          <option>Kedarkantha</option>
-          <option>Chopta Tungnath</option>
-          <option>Nag Tibba</option>
-          <option>Roopkund</option>
-          <option>Valley of Flowers</option>
-          <option>Har Ki Dun</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Difficulty</label>
-        <select>
-          <option>Easy (Beginner)</option>
-          <option>Moderate</option>
-          <option>Hard (Experienced)</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Preferred Month</label>
-        <select>
-          <option>January</option>
-          <option>February</option>
-          <option>March</option>
-          <option>April</option>
-          <option>May</option>
-          <option>June</option>
-          <option>October</option>
-          <option>November</option>
-          <option>December</option>
-        </select>
-      </div>
-      <button class="plan-btn">Get My Plan →</button>
+      <form action="https://formspree.io/f/xbdnqlrz" method="POST">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+        </div>
+        <div class="form-group">
+          <label>Destination</label>
+          <select name="destination" required>
+            <option>Kedarkantha</option>
+            <option>Chopta Tungnath</option>
+            <option>Nag Tibba</option>
+            <option>Roopkund</option>
+            <option>Valley of Flowers</option>
+            <option>Har Ki Dun</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Difficulty</label>
+          <select name="difficulty" required>
+            <option>Easy (Beginner)</option>
+            <option>Moderate</option>
+            <option>Hard (Experienced)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Month</label>
+          <select name="month" required>
+            <option>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+            <option>October</option>
+            <option>November</option>
+            <option>December</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Group Size</label>
+          <select name="group_size" required>
+            <option>Solo (1)</option>
+            <option>2-3 People</option>
+            <option>4-6 People</option>
+            <option>7-12 People</option>
+          </select>
+        </div>
+        <button type="submit" class="plan-btn">Book My Trek →</button>
+      </form>
     </div>
   </div>
 </section>
@@ -290,7 +335,7 @@
       <div class="gallery-label">Kedarkantha Summit</div>
     </div>
     <div class="gallery-item">
-     <img src="image/cf.jpeg" class="gallery-img" alt="Campfire Nights">
+      <img src="image/cf.jpeg" class="gallery-img" alt="Campfire Nights">
       <div class="gallery-label">Campfire Nights</div>
     </div>
     <div class="gallery-item">
@@ -328,7 +373,7 @@
       <p class="footer-desc">Himalayan trek experiences led by a local guide who genuinely loves the mountains. Small groups, big experiences, zero shortcuts.</p>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/aman-gusain-298310258/" class="social-btn">in</a>
-<a href="https://www.instagram.com/_aman_gusain/" class="social-btn">ig</a>
+        <a href="https://www.instagram.com/_aman_gusain/" class="social-btn">ig</a>
       </div>
     </div>
     <div class="footer-col">
